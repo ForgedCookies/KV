@@ -109,7 +109,7 @@ const D={"total": 217, "st": [{"d": "Batu Caves", "a": ["Batu Caves"], "x": 1, "
 const $=s=>document.querySelector(s);
 const norm=s=>s.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/[^a-z0-9]/g,"");
 const acc=new Map(),dups=new Map(),digs=new Map(),subs=new Map();
-const EMO={"Bukit Nanas":"🍍"};
+const EMO={"Bukit Nanas":"🍍","Semantan":"📷"};
 D.st.forEach((s,i)=>{
  s.a.forEach(a=>acc.set(norm(a),i));
  (s.bs||[]).forEach(b=>subs.set(norm(b),i));
